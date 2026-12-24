@@ -128,7 +128,7 @@ export default function Events() {
 
      
 
-      {/* <div className="relative w-full md:w-2/3 rounded-[10px] overflow-hidden min-h-[520px] md:min-h-[750px] lg:min-h-[900px]">
+      <div className="relative w-full md:w-2/3 rounded-[10px] overflow-hidden min-h-[520px] md:min-h-[750px] lg:min-h-[900px] mt-12">
     
         <div className="absolute inset-0">
           <img
@@ -172,7 +172,7 @@ export default function Events() {
             See the route
           </a>
         </div>
-      </div> */}
+      </div>
 
       {/* <SectionDivider /> */}
 
@@ -208,9 +208,9 @@ export default function Events() {
         </div>
       </div> */}
 
-      {/* <SectionDivider /> */}
+      <SectionDivider />
 
-      <div className="relative w-full md:w-2/3 rounded-[10px] overflow-hidden min-h-[540px] md:min-h-[900px] lg:min-h-[900px] mt-12 ">
+      <div className="relative w-full md:w-2/3 rounded-[10px] overflow-hidden min-h-[540px] md:min-h-[900px] lg:min-h-[900px] ">
       
         <div className="absolute inset-0">
           <img
