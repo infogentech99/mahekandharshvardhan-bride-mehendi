@@ -82,8 +82,8 @@ export default function Events() {
       </h2>
 
      
-      <div className="relative w-full md:w-2/3 mt-12 rounded-[10px] overflow-hidden min-h-[460px] md:min-h-[750px] lg:min-h-[850px]">
-        {/* Background Image */}
+      {/* <div className="relative w-full md:w-2/3 mt-12 rounded-[10px] overflow-hidden min-h-[460px] md:min-h-[750px] lg:min-h-[850px]">
+       
         <div className="absolute inset-0">
           <img
             src="/assets/sangeet_h.jpg"
@@ -94,7 +94,7 @@ export default function Events() {
 
        
 
-        {/* Content .*/}
+       
         <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-36 md:pt-100">
         
           <h2 className="text-[#f0d9a4] italianno-regular text-[40px] md:text-4xl lg:text-[40px] leading-12 font-semibold text-center">
@@ -121,17 +121,15 @@ export default function Events() {
             See the route
           </a>
         </div>
-      </div>
-      {/* new code   akash check*/}
+      </div> */}
+     
 
-      <SectionDivider />
+      {/* <SectionDivider /> */}
 
-      {/* <h2 className="text-white bg-[#BC610A] playfair-display text-[18px] md:text-xl lg:text-[30px] mt-5 border px-6 py-2 rounded-xl">
-        Sunday, 24th January 2027
-      </h2> */}
+     
 
-      <div className="relative w-full md:w-2/3 rounded-[10px] overflow-hidden min-h-[520px] md:min-h-[750px] lg:min-h-[900px]">
-        {/* Background Image */}
+      {/* <div className="relative w-full md:w-2/3 rounded-[10px] overflow-hidden min-h-[520px] md:min-h-[750px] lg:min-h-[900px]">
+    
         <div className="absolute inset-0">
           <img
             src="/assets/bhaat_bg.webp"
@@ -148,11 +146,9 @@ export default function Events() {
           />
         </Reveal>
 
-        {/* Content */}
+        
         <div className="absolute inset-0 z-20 flex flex-col items-center justify-start px-6 lg:px-20 pt-37 md:pt-60 lg:pt-80">
-          {/* <h2 className="text-[#8B2635] great-vibes-regular text-[34px] md:text-4xl lg:text-[40px] leading-tight font-semibold text-center">
-            Bhaat & Mehendi
-          </h2> */}
+          
           <h2 className="text-[#8B2635] italianno-regular text-[40px] md:text-4xl lg:text-[40px] leading-tight font-semibold text-center">
 
             Tints <span  className="pr-2">of</span>  Tradition
@@ -176,26 +172,14 @@ export default function Events() {
             See the route
           </a>
         </div>
-      </div>
+      </div> */}
 
-      <SectionDivider />
+      {/* <SectionDivider /> */}
 
-       <div className="relative w-full md:w-2/3 flex min-h-[520px] flex-col items-center justify-center rounded-[10px] bg-[url('/assets/haldi_n2.webp')] bg-cover bg-no-repeat md:min-h-[750px] lg:min-h-[900px]">
-      {/* <div className="relative w-full md:w-2/3 flex flex-col items-center justify-center bg-[url('/assets/haldi_n2.webp')]  bg-cover bg-no-repeat rounded-[10px]"> */}
-        {/* Background Image */}
-        {/* <Reveal from="bottom">
-          <img
-            src="/assets/haldi_bottom.webp"
-            alt="Wedding Logo"
-            className="w-full rounded-[10px]"
-          />
-        </Reveal> */}
-
-        {/* Content on Top */}
+       {/* <div className="relative w-full md:w-2/3 flex min-h-[520px] flex-col items-center justify-center rounded-[10px] bg-[url('/assets/haldi_n2.webp')] bg-cover bg-no-repeat md:min-h-[750px] lg:min-h-[900px]">
+     
         <div className="absolute inset-0 flex flex-col items-center justify-start rounded-2xl px-6 lg:px-20 mt-40 md:mt-70 lg:mt-40">
-          {/* <h2 className="text-[#BC610A] great-vibes-regular text-[32px] md:text-5xl lg:text-[40px] leading-tight font-semibold text-center">
-            Haldi
-          </h2> */}
+         
           <h2 className="text-[#BC610A] italianno-regular text-[40px] md:text-4xl lg:text-[40px] leading-12 font-semibold text-center">
             
             The Denim - Yellow Affair
@@ -203,9 +187,7 @@ export default function Events() {
           <p className="text-[#BC610A] playfair-display text-[17px] md:text-lg mt-3 text-center">
             Tuesday, 26th January 2027
           </p>
-          {/* <p className="text-[#BC610A] playfair-display text-[17px] md:text-lg mt-3 text-center">
-            8:15 am
-          </p> */}
+         
           <p className="text-[#BC610A] playfair-display text-[17px] md:text-lg mt-3 text-center leading-4">
             <b> Haldi -</b> 8:15 am <br />
           </p>
@@ -224,12 +206,12 @@ export default function Events() {
             See the route
           </a>
         </div>
-      </div>
+      </div> */}
 
-      <SectionDivider />
+      {/* <SectionDivider /> */}
 
-      <div className="relative w-full md:w-2/3 rounded-[10px] overflow-hidden min-h-[540px] md:min-h-[900px] lg:min-h-[900px]">
-        {/* Background Image */}
+      <div className="relative w-full md:w-2/3 rounded-[10px] overflow-hidden min-h-[540px] md:min-h-[900px] lg:min-h-[900px] mt-12 ">
+      
         <div className="absolute inset-0">
           <img
             src="/assets/wedding_bg.webp"
